@@ -1,4 +1,4 @@
-# test-gala
+### Bump Gala/Mutter/GSD ?
 
 TODO: revisit all incidents and write them below :upside_down_face: 
 
@@ -30,3 +30,15 @@ TODO: revisit all incidents and write them below :upside_down_face:
 
 - [ ] Alt+Tab
   - <sub>Session crashes: https://github.com/elementary/gala/issues/1312</sub>
+
+**Picture in picture:**
+
+- [ ] Resize window
+  - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1474</sub>
+- [ ] Move the window
+  - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/pull/1506</sub>
+
+**Settings:**
+
+- [ ] All plugins opens
+  - <sub>Ubuntu-only schema key: https://github.com/elementary/switchboard-plug-keyboard/pull/427</sub>
