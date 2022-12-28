@@ -47,3 +47,8 @@ TODO: revisit all incidents and write them below :upside_down_face:
 
 - [ ] All plugins opens
   - <sub>Ubuntu-only / Removed schema key: https://github.com/elementary/switchboard-plug-keyboard/pull/427</sub>
+
+**Notifications:**
+
+- [ ] Test other changes while `watch -n0.2 notify-send hello`
+  - <sub>Crash: https://github.com/elementary/gala/issues/1456</sub>
