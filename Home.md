@@ -1,8 +1,6 @@
-# test-what
+# test-gala
 
 TODO: revisit all incidents and write them below :upside_down_face: 
-
-### gala
 
 **Multitasking view:**
 
@@ -32,28 +30,3 @@ TODO: revisit all incidents and write them below :upside_down_face:
 
 - [ ] Alt+Tab
   - <sub>Session crashes: https://github.com/elementary/gala/issues/1312</sub>
-
-### dock
-
-- [ ] Open some apps
-  - <sub>bamf crashes: https://github.com/NixOS/nixpkgs/pull/192174#issuecomment-1257011432</sub>
-
-### greeter
-
-- [ ] Change accent color, reboot and re-login
-  - <sub>TODO</sub>
-
-### terminal
-
-- [ ] Close the terminal
-  - <sub>glib bump: https://github.com/NixOS/nixpkgs/pull/192174#issuecomment-1257011432</sub>
-
-### calendar
-
-- [ ] Check date numbers
-  - <sub>glib bump: https://github.com/NixOS/nixpkgs/pull/192174#discussion_r975994088</sub>
-
-### files
-
-- [ ] Remove a bookmark
-  - <sub>Crashes: https://github.com/elementary/files/issues/2061</sub>
