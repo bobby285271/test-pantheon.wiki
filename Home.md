@@ -13,6 +13,11 @@ TODO: revisit all incidents and write them below :upside_down_face:
 - [ ] Switch to another workspace / window preview
   - <sub>Mutter 3.38 -> 40: https://github.com/elementary/gala/issues/1354</sub>
 
+**Zoom:**
+
+- [ ] Zoom in and out (<kbd>Super</kbd> + <kbd>+</kbd>)
+  - <sub>?: https://github.com/elementary/gala/issues/1484</sub>
+
 **Window manager:**
 
 - [ ] Workspace switching animation
