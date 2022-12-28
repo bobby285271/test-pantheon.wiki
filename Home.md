@@ -41,4 +41,4 @@ TODO: revisit all incidents and write them below :upside_down_face:
 **Settings:**
 
 - [ ] All plugins opens
-  - <sub>Ubuntu-only schema key: https://github.com/elementary/switchboard-plug-keyboard/pull/427</sub>
+  - <sub>Ubuntu-only / Removed schema key: https://github.com/elementary/switchboard-plug-keyboard/pull/427</sub>
