@@ -7,7 +7,7 @@ TODO: revisit all incidents and write them below :upside_down_face:
 - [ ] Select a window
   - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1413</sub>
 - [ ] Select an empty place
-  - <sub>Regression from DnD fixes: https://github.com/elementary/gala/issues/1473`</sub>
+  - <sub>Regression from DnD fixes: https://github.com/elementary/gala/issues/1473</sub>
 - [ ] Drag a window to another workspace
   - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1467</sub>
 - [ ] Switch to another workspace / window preview
