@@ -40,7 +40,7 @@ TODO: revisit all incidents and write them below :upside_down_face:
 
 - [ ] Resize window
   - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1474</sub>
-- [ ] Move the window - not a smooth one right now, fix pending
+- [ ] Move the window - not a smooth one right now and have pending PR
   - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/pull/1506</sub>
 
 **Settings:**
