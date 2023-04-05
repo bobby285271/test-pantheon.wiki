@@ -12,6 +12,8 @@ TODO: revisit all incidents and write them below :upside_down_face:
   - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1467</sub>
 - [x] Switch to another workspace / window preview
   - <sub>Mutter 3.38 -> 40: https://github.com/elementary/gala/issues/1354</sub>
+- [x] Close a window
+  - <sub>Mutter 3.38 -> 42: https://github.com/elementary/gala/issues/1578</sub>
 
 **Zoom:**
 
