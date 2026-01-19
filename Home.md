@@ -49,6 +49,8 @@ TODO: revisit all incidents and write them below :upside_down_face:
 
 - [x] All plugins opens
   - <sub>Ubuntu-only / Removed schema key: https://github.com/elementary/switchboard-plug-keyboard/pull/427</sub>
+- [x] No weird mouse icon
+  - <sub>GTK 4.20: https://github.com/NixOS/nixpkgs/issues/470695</sub>
 
 **Notifications:**
 
